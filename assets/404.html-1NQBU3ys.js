@@ -1,0 +1,1 @@
+import{a as e,n as t,r as n,t as r}from"./app-D3gS1lfK.js";var i=r({},[[`render`,function(r,i){return e(),n(`div`,null,[...i[0]||=[t(`p`,null,`404 Not Found`,-1)]])}]]),a=JSON.parse(`{"path":"/404.html","title":"","lang":"en-US","frontmatter":{"layout":"NotFound"},"git":{},"filePathRelative":null}`);export{i as comp,a as data};
